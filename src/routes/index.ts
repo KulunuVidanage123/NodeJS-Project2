@@ -7,7 +7,7 @@ import userRouter from './user.route';
 const routes = Router();
 
 routes.use('/products', productRouter);
-routes.use('/auth', authRouter);      // → POST /api/auth/register, /api/auth/login
-routes.use('/user', userRouter);      // → GET/PUT /api/user/profile
+routes.use('/auth', authRouter);      
+routes.use('/user', userRouter);      
 
 export default routes;

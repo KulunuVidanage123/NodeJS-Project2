@@ -1,7 +1,7 @@
 // src/routes/user.route.ts
 import { Router } from 'express';
 import * as userController from '../controllers/user.controller';
-import { authenticateToken } from '../middlewares/auth.middleware'; // ← import
+import { authenticateToken } from '../middlewares/auth.middleware';
 
 const userRouter = Router();
 
